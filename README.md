@@ -4,7 +4,7 @@
 
 **[下载整个项目 ZIP](https://github.com/tsny1xxee/seedream/archive/refs/heads/main.zip)** · [查看 1080p 短片](https://github.com/tsny1xxee/seedream/raw/refs/heads/main/Seedream.mp4) · [下载 Blender 模型](https://github.com/tsny1xxee/seedream/raw/refs/heads/main/Seedream.blend)
 
-[![第 54 帧，火箭飞越地球晨昏线](Seedream-4K.png)](https://github.com/tsny1xxee/seedream/raw/refs/heads/main/Seedream-4K.png)
+[![第 54 帧，火箭飞越地球晨昏线](Seedream%20%E9%A2%84%E8%A7%88%E5%9B%BE.jpg)](https://github.com/tsny1xxee/seedream/raw/refs/heads/main/Seedream-4K.png)
 
 ## 查看模型
 
